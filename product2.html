@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Yannaungshein">
+    <meta name="description" content="product 2">
+    <title>product 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <link rel="stylesheet" href="style2.css">
+
+
+</head>
+
+<body>
+    <header class="p-3 text-bg-dark" style="margin-bottom: 20px;">
+        <div class="container">
+            <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"> <a
+                    href="/" class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none"> <svg
+                        class="bi me-2" width="40" height="32" role="img" aria-label="Bootstrap">
+                        <use xlink:href="#bootstrap"></use>
+                    </svg> </a>
+                <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
+                    <li><a href="#" class="nav-link px-2 text-secondary"
+                            style="font-size: large; background-color: white; border-radius: 10rem;">IT House</a></li>
+                    <li><a href="index.html" class="nav-link px-2 text-white">Home</a></li>
+                    <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle show" href="#"
+                            data-bs-toggle="dropdown" aria-expanded="true">Prices</a>
+                        <ul class="dropdown-menu show" data-bs-popper="static">
+                            <li><a class="dropdown-item" href="product1.html">iPhones</a></li>
+                            <li><a class="dropdown-item" href="product2.html">MacBook</a></li>
+                            <li><a class="dropdown-item" href="product3.html">AccessoriesOne</a></li>
+                            <li><a class="dropdown-item" href="product4.html">AccessoriesTwo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="nav-link px-2 text-white">Contact</a></li>
+                    <li><a href="about-us.html" class="nav-link px-2 text-white">About</a></li>
+                </ul>
+                <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search"> <input type="search"
+                        class="form-control form-control-dark text-bg-dark" placeholder="Search..." aria-label="Search">
+                </form>
+                <div class="text-end"> <button type="button" class="btn btn-outline-light me-2">Login</button> <button
+                        type="button" class="btn btn-warning">Sign-up</button> </div>
+                
+            </div>
+        </div>
+    </header>
+
+
+    <div class="products">
+        <div class="product1">
+            <img src="image2/macbookair13.jpg" alt="macbookair13  photo">
+            <h5> <span>MacBook Air 13" </span> </h5>
+            <h6> <span>M4 chip </span> </h6>
+            <span class="paragraph">Strikingly thin and fast so you can work, play, or create anywhere. </span>
+            <p> <span>$999</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/macbookair15.jpg" alt="macbookair15 photo">
+            <h5> <span>MacBook Air 15" </span> </h5>
+            <h6> <span>M4 chip </span> </h6>
+            <span class="paragraph">A new color is in the air. Now with Sky Blue. </span>
+            <p> <span>$1099</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/macbookpro.jpg" alt="macbookpro photo">
+            <h5> <span>MacBook Pro 14"" </span> </h5>
+            <h6> <span>M5, M4 Pro, or M4 Max chip </span> </h6>
+            <span class="paragraph">The M5 chip joins M4 Pro and M4 Max to create the most advanced series of chips ever
+                built for a pro laptop. </span>
+            <p> <span>$1499</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/macbookpro15.jpg" alt="macbookpro15 photo">
+            <h5> <span>MacBook Pro 15" </span> </h5>
+            <h6> <span>M5, M4 Pro, or M4 Max chip </span> </h6>
+            <span class="paragraph">The most advanced Mac laptops for demanding workflows. </span>
+            <p> <span>$1599</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/maclineup.jpg" alt="maclineup photo">
+            <h5> <span>Mac Lineup </span> </h5>
+            <h6> <span>M5, M4 Pro, or M4 Max chip </span> </h6>
+            <span class="paragraph">The most advanced Mac laptops for demanding workflows. </span>
+            <p> <span>$1099--$5099</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/macmini.jpg" alt="macmini photo">
+            <h5> <span>Mac Mini </span> </h5>
+            <h6> <span>M4 or M4 Pro chip </span> </h6>
+            <span class="paragraph">The mini-est, most affordable Mac with mighty performance. </span>
+            <p> <span>$599</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/iMac.png" alt="iMac photo">
+            <h5> <span>iMac </span> </h5>
+
+            <p> <span>$1299</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/mac-studio.jpg" alt="mac-studio photo">
+            <h5> <span>Mac Studio</span> </h5>
+            <h6> <span>M4 Max or M3 Ultra chip </span> </h6>
+            <span class="paragraph">Powerful performance and extensive connectivity for pro workflows. </span>
+            <p> <span>$1999</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/macPro.jpg" alt="macPro photo">
+            <h5> <span>Mac Pro</span> </h5>
+            <h6> <span>M2 Ultra chip </span> </h6>
+            <span class="paragraph">A pro workstation with PCIe expansion for demanding workflows.</span>
+            <p> <span>$1099</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/studio_display_3fc031be0_2x.jpg" alt="studio_display photo">
+            <h5> <span>Studio Display</span> </h5>
+            <h6> <span> Ultra chip</span> </h6>
+            <span class="paragraph">A 5K Retina display with stellar camera and audio.</span>
+            <p> <span>$1599</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/pro_display_8596d9439_2x.jpg" alt="pro_display photo">
+            <h5> <span>Pro Display XDR</span> </h5>
+            <h6> <span> Ultra chip</span> </h6>
+            <span class="paragraph">An advanced 6K XDR display for pro workflows.</span>
+            <p> <span>$4999</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+        <div class="product1">
+            <img src="image2/macbookpro1.jpg" alt="macbookpro1 photo">
+            <h5> <span>MacBook Pro</span> </h5>
+            <h6> <span> M5 or M4 Max chip </span> </h6>
+            <span class="paragraph">The most advanced Mac laptops for demanding workflows.</span>
+            <p> <span>$4999</span></p>
+            <button class="button" onclick="cartPlus()"> BUY</button>
+        </div>
+
+
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer1">
+
+
+            <div>
+                <h5 class="footer2">Shop and Learn</h5>
+                <ul class="footer3">
+                    <li>Store</li>
+                    <li>Mac</li>
+                    <li>iPad</li>
+                    <li>iPhone</li>
+                    <li>Watch</li>
+                    <li>Vision</li>
+                    <li>AirPods</li>
+                    <li>TV & Home</li>
+                    <li>AirTag</li>
+                    <li>Accessories</li>
+                    <li>Gift Cards</li>
+                    <li>Apple Wallet</li>
+                </ul>
+            </div>
+
+
+            <div>
+                <h5 class="footer2">Account</h5>
+                <ul class="footer4">
+                    <li>Manage Your Apple Account</li>
+                    <li>Apple Store Account</li>
+                    <li>iCloud.com</li>
+                </ul>
+            </div>
+
+
+            <div>
+                <h5 class="footer2">Entertainment</h5>
+                <ul class="footer4">
+                    <li>Apple One</li>
+                    <li>Apple TV+</li>
+                    <li>Apple Music</li>
+                    <li>Apple Arcade</li>
+                    <li>Apple Fitness+</li>
+                    <li>Apple News+</li>
+                    <li>Apple Podcasts</li>
+                    <li>Apple Books</li>
+                    <li>App Store</li>
+                </ul>
+            </div>
+
+
+            <div>
+                <h5 class="footer2">Apple Store</h5>
+                <ul class="footer4">
+                    <li>Find a Store</li>
+                    <li>Genius Bar</li>
+                    <li>Today at Apple</li>
+                    <li>Group Reservations</li>
+                    <li>Apple Camp</li>
+                    <li>Apple Store App</li>
+                    <li>Certified Refurbished</li>
+                    <li>Apple Trade In</li>
+                    <li>Financing</li>
+                    <li>Carrier Deals at Apple</li>
+                    <li>Order Status</li>
+                    <li>Shopping Help</li>
+                </ul>
+            </div>
+
+
+
+
+
+
+
+            <div class="copyright">
+                &copy; 2025 IT House. All rights reserved.
+            </div>
+    </footer>
+
+</body>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+
+</html>

@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+
+}
+
+.products {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat (5, 1fr);
+    place-items: center;
+    gap: 20px;
+    grid-auto-rows: minmax(100px, auto);
+}
+
+.product1 {
+    background-color: #f0f4f8;
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 200px;
+    height: 350px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+.product1:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px black;
+    cursor: pointer;
+}
+
+.product1 img {
+    width: 180px;
+    height: 250px;
+    object-fit: cover;
+    border: 1px solid white;
+    padding-top: 10px;
+    border-radius: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+h6,
+p {
+
+    margin-top: 1px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+h6 span {
+    color: #7e35e3;
+
+
+}
+
+
+
+.button {
+    background-color: #f97316;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+.product1 img:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 -2px 16px rgb(224, 225, 232);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 -2px 16px rgb(224, 225, 232);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-color: #2563eb;
+}
+
+#cart-count {
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: red;
+    color: white;
+    position: absolute;
+
+    right: 72px;
+
+}
+
+.footer {
+    background-color: #1f2937;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+.footer2 {
+    color: white;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.footer3 {
+    list-style: none;
+    font-size: 1rem;
+}
+
+.footer4 {
+    list-style: none;
+    font-size: small;
+}
+
+.copyright {
+    margin-top: 50px;
+    font-size: 14px;
+    color: #9ca3af;
+}
